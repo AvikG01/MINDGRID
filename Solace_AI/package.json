@@ -1,0 +1,9 @@
+{
+  "scripts": {
+    "migrate": "npm --prefix Backend run migrate",
+    "seed": "npm --prefix Backend run seed"
+  },
+  "dependencies": {
+    "openai": "^3.3.0"
+  }
+}

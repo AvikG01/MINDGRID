@@ -1,0 +1,53 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment variables & secrets (keep .env.example)
+.env
+**/.env
+!.env.example
+!**/.env.example
+
+# Production builds
+dist/
+**/dist/
+build/
+**/build/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Temporary files & agent artifacts
+.gemini/
+
+.next/
+**/.env.*
+.env.*
+__pycache__/
+*.pyc
+.venv/
+venv/
+coverage/
+*.sqlite3
+.pytest_cache/
+.mypy_cache/
+.turbo/
+out/
+vendor/
+target/
